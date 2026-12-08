@@ -21,7 +21,6 @@ I like turning small microcontrollers into complete computers: video output, sou
 ## 🎹 Music and audio
 
 - [FabMetronome](https://github.com/fdivitto/FabMetronome): Bluetooth LE MIDI metronome with ESP32
-- [FabDrummer](https://github.com/fdivitto/FabDrummer)
 - Sound libraries for the [Roland Fantom-0](https://github.com/fdivitto/Roland-Fantom-0-Sound-Library) and the [Korg Wavestate](https://github.com/fdivitto/KorgWavestate-SoundLibrary)
 
 ## 🕹️ Retro-computing and hardware
